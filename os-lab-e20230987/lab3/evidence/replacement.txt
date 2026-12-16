@@ -1,0 +1,9 @@
+
+=== NEW FILE USING THE OLD NAME ===
+19680352 -rw-rw-r-- 2 gic-sok-makara gic-sok-makara 12 Dec 16 15:36 maple-backup.txt
+19680352 -rw-rw-r-- 2 gic-sok-makara gic-sok-makara 12 Dec 16 15:36 maple-hard.txt
+19680368 lrwxrwxrwx 1 gic-sok-makara gic-sok-makara  9 Dec 16 15:43 maple-soft.txt -> maple.txt
+19680367 -rw-rw-r-- 1 gic-sok-makara gic-sok-makara 12 Dec 16 15:44 maple.txt
+maple.txt: version 609
+hard: version 598
+soft: version 609
